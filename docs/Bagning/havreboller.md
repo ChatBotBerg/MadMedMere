@@ -70,7 +70,7 @@ Min erfaring er at jo lysere melen er jo mere fødselsdags agtige er de.
     - 190 g havre gryn
     - 50 g Chia gryn 
   - 80 g Maizenamel
-  - 48 dl lunkent vand
+  - 8 dl lunkent vand
   - 25- 30 g gær
   - 2 æggehvider
   - 2 ts salt ( 16g)

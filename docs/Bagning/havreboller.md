@@ -26,7 +26,7 @@ Alt hvad der kræves af udstyr er:
   - 100 g havremel
   - 70 gram boghvedemel ( eller ærtemel)
   - 55 g havregryn
-  - 40 g Maizenamel
+  - 0 g Maizenamel
   - 4 dl lunkent vand
   - 15 g gær
   - 1 æggehvide
